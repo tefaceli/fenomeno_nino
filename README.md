@@ -1,5 +1,7 @@
 # Datos del especial El Niño 2026-2027 · Primicias
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=ecuador-rain-emergencies)
+
 Este repositorio tiene los datos del especial de **Primicias** sobre el fenómeno de El Niño 2026-2027 en Ecuador. El equipo de datos de Primicias los reúne, procesa y publica a partir de fuentes oficiales, y alimentan la herramienta **Tu zona**: cada persona elige su parroquia y ve si hay una alerta de lluvia del INAMHI, qué tan susceptible es su territorio a inundaciones y a movimientos en masa, cuántas emergencias registró la Secretaría Nacional de Gestión de Riesgos y, en la costa, cuándo es el próximo aguaje.
 
 Todos los datos están asignados a las **1.240 parroquias del Consejo Nacional Electoral (CNE), 2025**. Algunos se actualizan solos varias veces al día; otros son fijos.
