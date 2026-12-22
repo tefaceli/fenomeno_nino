@@ -252,7 +252,8 @@ for numero, pagina in enumerate(documento, start=1):
             recomendacion = " ".join(textos[len(textos) - n_rec:])
             cuerpo = " ".join(textos[:len(textos) - n_rec])
 
-            m = re.match(r"Vía\s+([^,]+),\s*(.*)$", cuerpo)
+            # Código de vía: E15, E383A, E45/E20... (a veces sin coma después: "Vía E15 Y Rocafuerte-Charapoto,")
+            m = re.match(r"Vía\s+([A-Z]\d+[A-Z]?(?:\s*/\s*[A-Z]\d+[A-Z]?)*)\s*,?\s*(.*)$", cuerpo)
             codigo_via = m.group(1).strip() if m else ""
             resto = m.group(2) if m else cuerpo
             if not codigo_via:
