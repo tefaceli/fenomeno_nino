@@ -1,14 +1,14 @@
 {
  "fuente": "Ministerio de Infraestructura y Tecnología (MIT), Informe de la Red Vial Estatal",
- "url_pdf": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/12/RVE_MAR22DIC.pdf",
- "corte": "2026-12-22T11:30:00-05:00",
- "actualizado": "2026-12-22T13:47:57-05:00",
+ "url_pdf": "https://www.mit.gob.ec/wp-content/uploads/downloads/2026/12/RVE_MIE23DIC.pdf",
+ "corte": "2026-12-23T11:00:00-05:00",
+ "actualizado": "2026-12-23T11:22:53-05:00",
  "nota": "Según el MIT, las vías que no constan en el reporte están habilitadas. Incluye solo la Red Vial Estatal.",
- "sha1_pdf": "182a8a8a31320cfcf09f5714b175541a387df0fd",
+ "sha1_pdf": "e0d59dda5c739081d3a450dcd52cf8cf22091bb4",
  "resumen": {
-  "total": 79,
+  "total": 81,
   "Vía cerrada": 7,
-  "Habilitado un carril": 67,
+  "Habilitado un carril": 69,
   "Paso controlado": 5
  },
  "vias": [
@@ -89,11 +89,11 @@
    "provincia": "ESMERALDAS",
    "codigo_via": "E20",
    "tramo": "Esmeraldas - Quinindé, tramo “Y” de San Mateo - Viche.",
-   "detalle": "Socavón, sector Winchele, km 8+000. Pérdida de la mesa, sector Chinca, km 32+700. Colapso de alcantarilla, sector Viche, km 45+000.",
+   "detalle": "Socavón, sector Winchele, km 8+000. Pérdida de la mesa, sector Chinca, km 32+700.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E20, Esmeraldas - Quinindé, tramo “Y” de San Mateo - Viche.\nSocavón, sector Winchele, km 8+000.\nPérdida de la mesa, sector Chinca, km 32+700.\nColapso de alcantarilla, sector Viche, km 45+000.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E20, Esmeraldas - Quinindé, tramo “Y” de San Mateo - Viche.\nSocavón, sector Winchele, km 8+000.\nPérdida de la mesa, sector Chinca, km 32+700.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -118,6 +118,18 @@
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
    "texto": "Vía E381, “Y” del Salto - Muisne.\nFalla del talud de la vía, sector Pueblo Nuevo, km 10+100.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 2
+  },
+  {
+   "region": "Costa",
+   "provincia": "ESMERALDAS",
+   "codigo_via": "E20",
+   "tramo": "Esmeraldas - Quinindé, tramo “Y” de San Mateo - Viche.",
+   "detalle": "Por trabajos de cambio de alcantarilla, km 45+000, de 07:30 a 14:30.",
+   "rutas_alternas": "Sin ruta alterna.",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Vía cerrada",
+   "texto": "Vía E20, Esmeraldas - Quinindé, tramo “Y” de San Mateo - Viche.\nPor trabajos de cambio de alcantarilla, km 45+000, de 07:30 a 14:30.\nSin ruta alterna.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 2
   },
   {
@@ -161,11 +173,11 @@
    "provincia": "MANABÍ",
    "codigo_via": "E15",
    "tramo": "Puerto Cayo - Puerto López - La Rinconada.",
-   "detalle": "Trabajos de limpieza de deslaves, sectores: Salango, Río Chico, Machalilla y Ayampe.",
+   "detalle": "Trabajos de limpieza de deslaves, sectores: Salango, Río Chico, Machalilla, Ayampe y Cinco Cerros.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E15, Puerto Cayo - Puerto López - La Rinconada.\nTrabajos de limpieza de deslaves, sectores: Salango, Río Chico, Machalilla y\nAyampe.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E15, Puerto Cayo - Puerto López - La Rinconada.\nTrabajos de limpieza de deslaves, sectores: Salango, Río Chico, Machalilla,\nAyampe y Cinco Cerros.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 3
   },
   {
@@ -269,11 +281,11 @@
    "provincia": "MANABÍ",
    "codigo_via": "E384",
    "tramo": "Calceta - Junín.",
-   "detalle": "Tramo: Junín - Intersección Vía (Portoviejo/Calderón). Hundimiento de calzada, km 13. Trabajos de estabilización cerro Junín, km 43, sector Cerro de Junín. Deslave, sector Pueblo Nuevo, km 46. Colapso de la alcantarilla y pérdida de mesa de la vía, km 50, sector La Encantada.",
+   "detalle": "Tramo: Junín - Intersección Vía (Portoviejo/Calderón). Hundimiento de calzada, km 13. Deslizamientos y deslaves, km 43, sector Cerro Junín. Deslave, sector Pueblo Nuevo, km 46. Colapso de la alcantarilla y pérdida de mesa de la vía, km 50, sector La Encantada.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E384, Calceta - Junín.\nTramo: Junín - Intersección Vía (Portoviejo/Calderón).\nHundimiento de calzada, km 13.\nTrabajos de estabilización cerro Junín, km 43, sector Cerro de Junín.\nDeslave, sector Pueblo Nuevo, km 46.\nColapso de la alcantarilla y pérdida de mesa de la vía, km 50, sector La\nEncantada.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E384, Calceta - Junín.\nTramo: Junín - Intersección Vía (Portoviejo/Calderón).\nHundimiento de calzada, km 13.\nDeslizamientos y deslaves, km 43, sector Cerro Junín.\nDeslave, sector Pueblo Nuevo, km 46.\nColapso de la alcantarilla y pérdida de mesa de la vía, km 50, sector La\nEncantada.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 4
   },
   {
@@ -326,26 +338,14 @@
   },
   {
    "region": "Costa",
-   "provincia": "MANABÍ",
-   "codigo_via": "E15 Y Rocafuerte-Charapoto",
-   "tramo": "sector Cañitas km 9, deslaves sobre la vía, vía cerrada",
-   "detalle": "",
-   "rutas_alternas": "Rutas alternas: E38 Rocafuerte-Tosagua",
-   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Vía cerrada",
-   "texto": "Vía E15 Y Rocafuerte-Charapoto, sector Cañitas km 9, deslaves sobre\nla vía, vía cerrada\nRutas alternas:\nE38 Rocafuerte-Tosagua\nCIRCULAR CON PRECAUCIÓN.",
-   "pagina": 4
-  },
-  {
-   "region": "Costa",
    "provincia": "EL ORO",
    "codigo_via": "E585",
-   "tramo": "Vega Rivera - Cerro Azul - Paccha - Zaruma, tramo Buenavista - Atahualpa.",
-   "detalle": "Paso provisional, km 18+600.",
+   "tramo": "Vega Rivera - Cerro Azul - Paccha - Zaruma, Tramo: Buenavista - Atahualpa.",
+   "detalle": "Paso provisional, km 18+600, km 22+000 y km 30+000.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E585, Vega Rivera - Cerro Azul - Paccha - Zaruma, tramo Buenavista -\nAtahualpa.\nPaso provisional, km 18+600.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E585, Vega Rivera - Cerro Azul - Paccha - Zaruma, Tramo: Buenavista -\nAtahualpa.\nPaso provisional, km 18+600, km 22+000 y km 30+000.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 5
   },
   {
@@ -353,11 +353,11 @@
    "provincia": "EL ORO",
    "codigo_via": "E25",
    "tramo": "Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El Paraíso) - Límite Provincial El Oro/ Loja (Puente Puyango).",
-   "detalle": "Derrumbe sector El Tigre, km 14.",
+   "detalle": "Asentamiento / Hundimientos permanentes, sector El Tigre, km 14.",
    "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
    "estado": "Habilitado un carril",
-   "texto": "Vía E25, Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El\nParaíso) - Límite Provincial El Oro/ Loja (Puente Puyango).\nDerrumbe sector El Tigre, km 14.\nCIRCULAR CON PRECAUCIÓN.",
+   "texto": "Vía E25, Las Lajas - Puente Puyango, tramo: Intersección (La Victoria/El\nParaíso) - Límite Provincial El Oro/ Loja (Puente Puyango).\nAsentamiento / Hundimientos permanentes, sector El Tigre, km 14.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 5
   },
   {
@@ -473,11 +473,11 @@
    "provincia": "BOLÍVAR",
    "codigo_via": "E491",
    "tramo": "Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.",
-   "detalle": "Deslizamientos, desde el km 60 al km 76, maquinaria trabaja en la limpieza y desalojo de material.",
-   "rutas_alternas": "Ruta alterna: Guaranda - Echeandía.",
+   "detalle": "Deslizamientos, desde el km 73 al km 76, maquinaria trabaja en la limpieza y desalojo de material.",
+   "rutas_alternas": "",
    "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
-   "estado": "Vía cerrada",
-   "texto": "Vía E491, Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.\nDeslizamientos, desde el km 60 al km 76, maquinaria trabaja en la limpieza y\ndesalojo de material.\nRuta alterna:\nGuaranda - Echeandía.\nCIRCULAR CON PRECAUCIÓN.",
+   "estado": "Habilitado un carril",
+   "texto": "Vía E491, Límite Provincial Bolívar/Los Ríos (El Limón) - Balsapamba.\nDeslizamientos, desde el km 73 al km 76, maquinaria trabaja en la limpieza y\ndesalojo de material.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 6
   },
   {
@@ -747,6 +747,18 @@
   {
    "region": "Sierra",
    "provincia": "AZUAY",
+   "codigo_via": "E582",
+   "tramo": "Cuenca - Molleturo - El Empalme.",
+   "detalle": "Tramo: Límite Provincial Guayas/Azuay - Molleturo. Derrumbe de gran magnitud, km 105.",
+   "rutas_alternas": "Ruta alterna: E59, Cuenca - Girón - Pasaje. E40, Zhud- Cochancay - El Triunfo.",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Vía cerrada",
+   "texto": "Vía E582, Cuenca - Molleturo - El Empalme.\nTramo: Límite Provincial Guayas/Azuay - Molleturo.\nDerrumbe de gran magnitud, km 105.\nRuta alterna:\nE59, Cuenca - Girón - Pasaje.\nE40, Zhud- Cochancay - El Triunfo.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 8
+  },
+  {
+   "region": "Sierra",
+   "provincia": "AZUAY",
    "codigo_via": "E35",
    "tramo": "Cuenca - Azogues, sector intercambiador de tráfico Monay - IESS.",
    "detalle": "La calle Cuzco permanecerá cerrada, debido a los trabajos de construcción que se ejecutan en el distribuidor de tráfico Monay-IESS.",
@@ -875,6 +887,18 @@
    "estado": "Habilitado un carril",
    "texto": "Vía E69, Sozoranga - Macará.\nDeslizamientos, sectores: Pénjamo y Buenavista.\nCIRCULAR CON PRECAUCIÓN.",
    "pagina": 9
+  },
+  {
+   "region": "Amazónica",
+   "provincia": "ZAMORA CHINCHIPE",
+   "codigo_via": "E50",
+   "tramo": "El Retorno - Zamora (Límite Urbano).",
+   "detalle": "Asentamientos de la mesa de la vía, sector El Retorno (Falla del Cura), km 25+350 al 25+930.",
+   "rutas_alternas": "",
+   "recomendacion": "CIRCULAR CON PRECAUCIÓN.",
+   "estado": "Habilitado un carril",
+   "texto": "Vía E50, El Retorno - Zamora (Límite Urbano).\nAsentamientos de la mesa de la vía, sector El Retorno (Falla del Cura), km\n25+350 al 25+930.\nCIRCULAR CON PRECAUCIÓN.",
+   "pagina": 10
   },
   {
    "region": "Amazónica",
